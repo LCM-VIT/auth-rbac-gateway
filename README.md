@@ -1,0 +1,13 @@
+﻿# auth-rbac-gateway
+
+Demo authentication and RBAC gateway service.
+
+## Architecture Notes
+
+- owner_team: LCM Platform
+- service: auth-rbac-gateway
+- environment: demo
+- database: postgres
+- queue: nats.events.demo
+
+This repository is intentionally public demo data for Company Brain webhook, graph, timeline, and retrieval testing.
